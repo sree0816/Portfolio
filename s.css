@@ -1,0 +1,77 @@
+/* Reset & Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000;
+  color: #00f0ff;
+  font-family: 'Courier New', Courier, monospace;
+  height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  text-align: center;
+  padding: 20px;
+  max-width: 600px;
+}
+
+/* Name and Title */
+.name {
+  font-size: 3em;
+  margin-bottom: 0.2em;
+}
+
+.tagline {
+  font-size: 1.5em;
+  color: #00e0ff;
+  margin-bottom: 1em;
+}
+
+/* Skills Section */
+.skills {
+  margin: 2em 0;
+}
+
+.skills h3 {
+  font-size: 1.3em;
+  margin-bottom: 0.5em;
+  text-decoration: underline;
+}
+
+.skills ul {
+  list-style: none;
+  padding: 0;
+}
+
+.skills ul li {
+  margin: 5px 0;
+  font-size: 1em;
+}
+
+/* Contact Section */
+.contact h3 {
+  font-size: 1.3em;
+  margin-bottom: 0.3em;
+  text-decoration: underline;
+}
+
+.contact p {
+  margin-bottom: 1em;
+}
+
+a {
+  color: #00f0ff;
+  text-decoration: none;
+  margin: 0 10px;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: #ffffff;
+}
